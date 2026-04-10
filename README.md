@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+Independent Security Researcher with Expertise on Solidity, Rust, Vyper and Clarity
+
+I Have Hit podiums in security contests and multiple Top ten finishes. Check out my Twitter/Telegram to know more ✨
+
 <!--
 **c0pp3rscr/c0pp3rscr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
